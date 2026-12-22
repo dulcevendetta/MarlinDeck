@@ -1,0 +1,6 @@
+{
+  "name": "MarlinDeck",
+  "description": "Precision USB 3D printer control workstation with complete Marlin G-code/M-code reference, live serial terminal, interactive 3D X/Y/Z axis & G-code toolpath visualizer, temperature monitoring graphs, and customizable macro buttons.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
